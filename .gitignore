@@ -1,0 +1,22 @@
+# Ignore Python virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+*.env
+
+
+# Database files (optional)
+*.sqlite3
+
+# VSCode settings (optional)
+.vscode/
+
+migrations
+
+clario-ai-firebase-admin-sdk.json
+tradehigh-config.json
+
